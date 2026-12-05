@@ -2,7 +2,7 @@
 
 # OpenDroidVM
 
-Try Android recoveries (TWRP, OrangeFox, ...) and ROMs on QEMU using device profiles. Ships with 70 device profiles. Profile browser: https://talhacevikk36.github.io/OpenDroidVM/
+Try Android recoveries and ROMs on QEMU using device profiles. Ships with 70 device profiles. Profile browser: https://talhacevikk36.github.io/OpenDroidVM/
 
 How it works under the hood: [docs/how-it-works.md](docs/how-it-works.md)
 
